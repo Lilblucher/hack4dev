@@ -1,0 +1,320 @@
+0:00
+0 seconds
+hello everybody my name is Tim glitter I'm a system administrator at idea and today I'll be speaking to you about the Computing resources that you'll be using
+0:08
+8 seconds
+for this haathon there are a few topics that I want to cover I'm starting with the Computing resources that will be allocated to each team and the login
+Chapter 2: Overview
+0:17
+17 seconds
+details that you'll require to gain access to these resources you'll be using Jupiter lab and for this Aon specifically memory management will be
+0:25
+25 seconds
+important so we'll be touching on that then I'll also cover how to install packages create virtual environments and upload and and download data from the server since you'll probably want to um
+0:34
+34 seconds
+download some of the data after aath is done so the for each hackathon they will
+Chapter 3: Computing Resources
+0:41
+41 seconds
+there are multiple teams um and there will be three people in a team um specifically with a maximum of of eight
+0:48
+48 seconds
+teams and each of these teams of three people will have access to their own Jupiter lab server each Jupiter lab
+0:54
+54 seconds
+server has 16 CPUs and 128 GB of RAM as well as 200 GB of hard drive space for
+1:02
+1 minute, 2 seconds
+this accathon uh this 128 GB of RAM will probably be the main bottleneck so I'll be touching on the monitoring techniques
+1:10
+1 minute, 10 seconds
+shortly now to gain access to this the server um each team will have the a URL um that is that is s to them along with
+Chapter 4: Login Details
+1:18
+1 minute, 18 seconds
+username and password case so that each team member can log into to their server so um the the format of the URL will is
+1:27
+1 minute, 27 seconds
+shown on the screen here and you'll just have to to replace region with your specific hackathon um so let's take Chile region as an example in that case
+1:35
+1 minute, 35 seconds
+it will be Chile ddsr 2025 -1 for the first team uh DSR is just data science
+1:42
+1 minute, 42 seconds
+Regional hackathon so um and then along with that you'll have username and password pairs
+1:50
+1 minute, 50 seconds
+um even though there's only three team members we've allocated we've created an extra one just to be um just in case it's needed um and you'll use this
+1:59
+1 minute, 59 seconds
+username and password to to log in um once you've um entered this URL into the browser um you'll see the names also
+2:07
+2 minutes, 7 seconds
+follow similar format with Team One um username starting with one and then the index uh or the the number of the user
+2:16
+2 minutes, 16 seconds
+and team two starts with two and then the number of user um this is the login dialogue that you will be shown um once you enter the
+2:24
+2 minutes, 24 seconds
+URL and then you can use the username and the password to log in now after logging in you'll you'll um be loading a jupyter lab session um and
+Chapter 5: JupyterLab
+2:33
+2 minutes, 33 seconds
+I've got a screenshot here of how it could look um and specifically what I want to touch on here is um that you you
+2:41
+2 minutes, 41 seconds
+are now able to open notebooks scripts text files um browser file structure and
+2:48
+2 minutes, 48 seconds
+also open a Linux terminal now if you do lose um this launcher window there you can also use the menus to just open
+2:56
+2 minutes, 56 seconds
+these components um individually here or you can open a new launcher window um but however you
+3:04
+3 minutes, 4 seconds
+prefer um you'll see that uh after logging in that each user will have a separate copy of the hackathon repository that's already been
+Chapter 6: Folder Structure
+3:12
+3 minutes, 12 seconds
+cloned and in addition to that there will also be a shade folder where um where the files files and folders in the
+3:21
+3 minutes, 21 seconds
+shade folder um will be shared across the team members so if you want to share your work um or this this will be the
+Chapter 7: Default Python Environment
+3:29
+3 minutes, 29 seconds
+place to save the files now for the for the default python environment that will be used for this
+3:38
+3 minutes, 38 seconds
+hackathon we've already um pre-installed all the packages that are required by the um provided notebooks so you don't
+3:45
+3 minutes, 45 seconds
+have to install any packages to run to run through the the provided notebooks so here I've open um opened
+Chapter 8: Jupyter Notebook
+3:55
+3 minutes, 55 seconds
+the repository and you can see all the python notebooks and the data folders and so on and I've and I've opened some of these
+4:02
+4 minutes, 2 seconds
+notebooks um and you'll see here at the bottom uh they we've added a a memory extension that that shows how much data
+4:11
+4 minutes, 11 seconds
+has been loaded into memory for the specific notebook um and as I said the memory is probably going to be your main
+Chapter 9: Jupyter Memory Management Overview
+4:19
+4 minutes, 19 seconds
+bottleneck for this for this um hackathon so it'll be important to monitor that so um just to just to
+4:26
+4 minutes, 26 seconds
+reiterate so each server has 128 G gab of ram Jupiter Jupiter will have access
+4:33
+4 minutes, 33 seconds
+to about 120 GB of that um and then it'll be important for you as a team to manage these resources and monitor and
+4:41
+4 minutes, 41 seconds
+coordinate um so what will happen if if you as a team do exceed these resources
+4:47
+4 minutes, 47 seconds
+and and use more than 128 gbt of ram um we've put um a memory monitoring program in place that will then look for the
+4:56
+4 minutes, 56 seconds
+largest open notebook um and accompanying jit and terminate that unfortunately um because otherwise we we
+5:04
+5 minutes, 4 seconds
+won't be able to guarantee the the Jupiter service stability um so if you want to run a large notebook it's import
+5:11
+5 minutes, 11 seconds
+it will be important to to let the other team members know and then also monitor it I I'll get into the monitoring techniques next but the in in case one
+5:21
+5 minutes, 21 seconds
+of your Colonels do get um killed this is the the the dialog box that will um be shown
+5:29
+5 minutes, 29 seconds
+so the easiest way I uh I would recommend to monitor these resources would be to um open a a new terminal so
+Chapter 10: htop - Server CPU & Memory Usage
+5:37
+5 minutes, 37 seconds
+that would be file new terminal and then use the H toop M line utility this will load uh this will show something similar
+5:45
+5 minutes, 45 seconds
+to this uh where you you see the um how much uh what what the percentage of usage is of every CPU as well as the
+5:52
+5 minutes, 52 seconds
+total memory used by the server so in this case we're using 36.9 GB out of a total of 123
+6:00
+6 minutes
+um in case everybody starts running um multiple notebooks this this could will probably become a lot busier so as an
+6:09
+6 minutes, 9 seconds
+example um here you can see 107 gabes has been used out of out of a total of
+6:16
+6 minutes, 16 seconds
+123 and most of the CPUs are almost fully occupied you can also see I'm using running there's a lot of
+6:25
+6 minutes, 25 seconds
+notebooks that are actually running in this case uh the the other way to to monitor the
+6:34
+6 minutes, 34 seconds
+the memory usage as I did point out before is to to look at the bottom of a specific notebook and and and uh this
+Chapter 11: Notebook Memory Usage
+6:42
+6 minutes, 42 seconds
+will show you how much resources this specific notebook is actually using so in this case reading data notebook is
+6:48
+6 minutes, 48 seconds
+using um 36 gabt and if I if I were to click on introduction um that'll this
+6:56
+6 minutes, 56 seconds
+this at the bottom of the screen would um refresh and show me how much gigabytes that that that notebook is using um so you know between these two I
+7:06
+7 minutes, 6 seconds
+I I think it you should be able to to get a very good overview of how much resources the team is using um and to cut back a little bit if you're seeing
+7:14
+7 minutes, 14 seconds
+see you're getting closer the limit to to avoid any large notebooks being killed um what you can also do if uh is
+Chapter 12: Closing Jupyter Kernels
+7:24
+7 minutes, 24 seconds
+to to have look at the Jupiter kernels that are loaded um you can gain access to this by clicking on this this button
+7:32
+7 minutes, 32 seconds
+here um and and then expanding the the list of kernels sometimes what could happen is that a Jupiter kernel could um
+7:41
+7 minutes, 41 seconds
+detach from The Notebook um and still be running the background and using memory um and in that case you can expand it here and see that it doesn't have a
+7:49
+7 minutes, 49 seconds
+corresponding notebook and and just shut down that
+Chapter 13: Package Installation
+7:57
+7 minutes, 57 seconds
+notebook Now function in packages um it is possible for you to install packages um that will be uh into the default
+8:05
+8 minutes, 5 seconds
+python environment um that is accessible to the whole team um and the command to do this is shown on the screen here um as you can see the virtual environment
+8:14
+8 minutes, 14 seconds
+is is actually stored in that shade folder that I showed previously and you're basically just doing a p install and the package name you can also
+8:21
+8 minutes, 21 seconds
+install packages for yourself only um by using Bach user um not that these commands are also shown in the readme in
+8:28
+8 minutes, 28 seconds
+the Repository um so as an example here you can see I'm opening a new terminal it will be file
+8:37
+8 minutes, 37 seconds
+new terminal terminal opened and then um you you're running this command and installing the cide
+8:45
+8 minutes, 45 seconds
+package and the end it say successfully installed so this will then be um the C package will then be accessible in any
+8:52
+8 minutes, 52 seconds
+um in the default python environment we we provide that we provide with the hack
+Chapter 14: Creating a New Virtual Environment
+9:01
+9 minutes, 1 second
+um alternatively if you if you do need to inst in some cases you might want to create your own virtual environment um
+9:08
+9 minutes, 8 seconds
+this would be for instance if you want to install a package that might have some dependency conflicts with the with the existing installed packages and you just want to tast T something out um the
+9:17
+9 minutes, 17 seconds
+commands to create a virtual a new virtual environment and accompaning Jupiter kernel is shown on the screen here but but you can see that um this is
+9:26
+9 minutes, 26 seconds
+this is also done in the terminal um you'll you'll be using the sorry you'll be using the VMV module to create a
+9:33
+9 minutes, 33 seconds
+virtual environment then Source it activate it install IPI kernel um then
+9:40
+9 minutes, 40 seconds
+then create a new Jupiter kernel um so that um Jupiter can find it and install the packages that you that you require
+9:49
+9 minutes, 49 seconds
+um after doing these steps um you'll see a new Jupiter kernel show up here um
+9:56
+9 minutes, 56 seconds
+that you'll be able to launch not though that um these these commands are also shown in our um get up read me um so you
+10:04
+10 minutes, 4 seconds
+don't have to remember them then finally I just want to touch on how to upload and download data um
+Chapter 15: Uploading and Downloading Data
+10:12
+10 minutes, 12 seconds
+this is built into the Jupiter um interface so uh you you can upload data by by using um this button and right
+10:20
+10 minutes, 20 seconds
+click on any file to download data um unfortunately you can't download whole directories so in that case I would recommend using the terminal and the tar
+10:28
+10 minutes, 28 seconds
+command line utility to to multiple files together and then just download that one f one
+10:36
+10 minutes, 36 seconds
+file now in terms of support for the regional hackathons um first I'm just going to talk about common problems uh
+Chapter 16: Getting Support
+10:44
+10 minutes, 44 seconds
+this would be like login problems pack installation problems um and so on we've covered this in uh through this presentation um so I would first go to
+10:53
+10 minutes, 53 seconds
+the readme and the getup readme these resources have a lot of um those answer a lot of those queries or problems um
+11:01
+11 minutes, 1 second
+and most of the regional hackathons will probably have some tutors available um which you can you can consult as well um
+11:08
+11 minutes, 8 seconds
+for more serious problems though um this this would have to be raised with the regional team maybe the lead organizer
+11:16
+11 minutes, 16 seconds
+um most likely this will happen if there are um multiple people having a similar problem that they that's not easy to resolve um in that case it'll be
+11:24
+11 minutes, 24 seconds
+important to get a short description of what happened um maybe get a screenshot or copy of that of the actual error message and importantly just include
+11:32
+11 minutes, 32 seconds
+information about the user login and the team number uh they they have um our contact details so they'll they'll raise your support ticket with us and we'll
+11:41
+11 minutes, 41 seconds
+follow up um as soon as as as possible um throughout the hackathon finally um let's just
+Chapter 17: Summary
+11:50
+11 minutes, 50 seconds
+summarize everything we've covered um so each team has their own Jupiter lab server the server has 16 CPUs and 128 G
+11:59
+11 minutes, 59 seconds
+Bice of Ram uh now it's important to remember to carefully um manage the resources of of
+12:06
+12 minutes, 6 seconds
+the ram between the team members and coordinate um so while you're using this using the system independently initially to just explore it um just try to keep
+12:15
+12 minutes, 15 seconds
+yourself to about a third of the ram um per user and then coordinate once once you want to start um running larger um
+12:26
+12 minutes, 26 seconds
+notebooks uh in terms of monitoring um I would recommend you using htop to get us overview of the whole server um or
+12:34
+12 minutes, 34 seconds
+alternatively if you want to see exactly which notebook it is that is using a lot of memory you can you can use the memory the bottom of a jup display at the
+12:42
+12 minutes, 42 seconds
+bottom of Jupiter notebook um you can also monitor the open kernels and close any kernels that might be using a lot of
+12:50
+12 minutes, 50 seconds
+memory that you don't need anymore uh in terms of sharing between the team members there's the shade folder where you can create folders of files to share
+12:58
+12 minutes, 58 seconds
+uh share cont content um and you can also in install uh new packages for the whole team in the virtual in the default in the
+13:07
+13 minutes, 7 seconds
+default python environment um uh and then for support try to check the documentation and for serious um
+13:15
+13 minutes, 15 seconds
+queries rais it with the regional organizing team also and and lastly just try to remember to to download your data on the last day of haathon because um at
+13:23
+13 minutes, 23 seconds
+the end of the final day um the service will be shut down okay thanks a lot and and good luck
+13:29
+13 minutes, 29 seconds
+with haathon hope you you guys enjoy it
+Sync to video time
