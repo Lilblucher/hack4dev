@@ -1,0 +1,16 @@
+experiment,time,notes,madrid_random,madrid_random_std,madrid_spatial,madrid_spatial_std,zero_shot,method,n,f1_mean,f1_std,draws
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend,5,0.4381704720498142,0.032923744149609,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend,25,0.6077808617255926,0.003971210211934972,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend,50,0.6088553742744187,0.005535498979634845,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_sm3,5,0.4411818086050049,0.03238377133043174,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_sm3,25,0.6121142314278919,0.004365933473870487,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_sm3,50,0.6167309450953247,0.0025858850437543435,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_sm,5,0.4400990448489456,0.031174277212105306,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_sm,25,0.6189588042934862,0.0010930941774270342,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_sm,50,0.6240417776763068,0.006034628977742651,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_sm9,5,0.44494317499547453,0.0387579851061218,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_sm9,25,0.6294583792567356,0.0007613076405987851,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_sm9,50,0.6531464761154875,0.004463763012872157,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_st_sm,5,0.46273792387762114,0.01609445226598047,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_st_sm,25,0.6169031155401745,0.0071140540893806494,2
+tr_sm_SMOKE,2026-10-22 12:54,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.44073399379786327,blend_st_sm,50,0.620771099903435,0.0017008605587758852,2

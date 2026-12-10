@@ -1,0 +1,26 @@
+experiment,time,notes,madrid_random,madrid_random_std,madrid_spatial,madrid_spatial_std,zero_shot,method,n,f1_mean,f1_std,draws
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend,5,0.5349957747981734,0.0469876596422546,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend,25,0.6376439068195181,0.012439311714179306,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend,50,0.6609343842721256,0.008227877686364146,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend,100,0.6722912525494823,0.006736221190336229,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend,200,0.6856602848739002,0.0053095999463340015,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm3,5,0.5447680930897889,0.052069853342129706,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm3,25,0.6575158344088474,0.012253021119888859,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm3,50,0.6832271516304416,0.007942401868253958,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm3,100,0.6990537171341218,0.005906219302701214,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm3,200,0.7129340375003624,0.004700279752776047,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm,5,0.548052299659559,0.05506700417853365,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm,25,0.663554191887672,0.012526440434425667,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm,50,0.6892623516710891,0.00875002338683399,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm,100,0.7058952407655802,0.005288086838663952,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm,200,0.7190108878961619,0.005228828304226533,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm9,5,0.5484181483458527,0.058952699475964154,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm9,25,0.6657169436742232,0.012975467249213347,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm9,50,0.6898186177328245,0.009398626022212921,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm9,100,0.7067097663262567,0.005498323141864458,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_sm9,200,0.7155720308527777,0.004841837527056813,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_st_sm,5,0.5619359894958965,0.04227057436930229,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_st_sm,25,0.6685057198144331,0.009419344510859073,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_st_sm,50,0.6925942742164968,0.005684156855661388,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_st_sm,100,0.7063568370287674,0.005664891681658481,20
+tr_sm,2026-10-22 12:59,v2|percity|lgbm|cov=False|nbr=5|clean=False|w=None,,,,,0.4958012823163551,blend_st_sm,200,0.7140802499304344,0.004805198874898082,20

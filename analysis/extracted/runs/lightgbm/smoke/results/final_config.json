@@ -1,0 +1,20 @@
+{
+  "data": "data",
+  "fset": "v2",
+  "scaling": "percity",
+  "model": "lgbm",
+  "coverage": false,
+  "nbr": 5,
+  "clean": false,
+  "methods": "blend",
+  "draws": 2,
+  "repeats": 1,
+  "seed": 42,
+  "smoke": true,
+  "methods_per_n": {
+    "5": "blend",
+    "25": "blend",
+    "50": "blend"
+  },
+  "n_features": 135
+}

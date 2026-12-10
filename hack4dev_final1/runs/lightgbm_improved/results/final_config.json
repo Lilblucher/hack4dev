@@ -1,0 +1,25 @@
+{
+  "data": "data",
+  "fset": "v2",
+  "scaling": "percity",
+  "model": "lgbm",
+  "coverage": false,
+  "nbr": 5,
+  "clean": false,
+  "methods": "5=blend_st_sm,25=blend_st_sm,50=blend_st_sm,100=blend_sm9,200=blend_sm",
+  "draws": 20,
+  "repeats": 5,
+  "seed": 42,
+  "smoke": false,
+  "run_dir": "runs/lightgbm_improved",
+  "weighting": "none",
+  "reuse_cv": "runs/lightgbm",
+  "methods_per_n": {
+    "5": "blend_st_sm",
+    "25": "blend_st_sm",
+    "50": "blend_st_sm",
+    "100": "blend_sm9",
+    "200": "blend_sm"
+  },
+  "n_features": 135
+}
